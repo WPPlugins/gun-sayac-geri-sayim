@@ -1,0 +1,27 @@
+/* Ayarlar → Gün Sayaç: kod oluşturucu */
+.gsa .gsa-lead { font-size: 14px; max-width: 860px; }
+.gsa-grid { display: grid; grid-template-columns: minmax( 0, 1.1fr ) minmax( 0, 1fr ); gap: 20px; align-items: start; margin-top: 16px; }
+@media ( max-width: 1100px ) { .gsa-grid { grid-template-columns: 1fr; } }
+.gsa-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 16px 20px; margin-bottom: 20px; }
+.gsa-card h2 { margin: 0 0 14px; font-size: 15px; }
+.gsa-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 0; border-top: 1px solid #f0f0f1; }
+.gsa-row:first-of-type { border-top: 0; }
+.gsa-row[hidden], .gsa [hidden] { display: none !important; }
+.gsa-label { flex: 0 0 140px; font-weight: 600; }
+.gsa-row select, .gsa-row input[type="text"] { min-width: 220px; }
+.gsa-row output { min-width: 24px; font-variant-numeric: tabular-nums; }
+.gsa-checks { display: flex; flex-wrap: wrap; gap: 6px 14px; flex: 1; }
+.gsa-color { display: inline-flex; align-items: center; gap: 6px; }
+.gsa-color input[type="color"] { width: 40px; height: 30px; padding: 0 2px; }
+.gsa-presets { display: flex; flex-wrap: wrap; gap: 8px; flex: 1; }
+.gsa-preset { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 8px; min-width: 72px; border: 1px solid #dcdcde; border-radius: 6px; background: #fff; cursor: pointer; font-size: 11px; }
+.gsa-preset:hover { border-color: #2271b1; }
+.gsa-preset.is-active { border-color: #2271b1; box-shadow: 0 0 0 1px #2271b1; }
+.gsa-swatch { width: 40px; height: 24px; border-radius: 5px; border: 1px solid rgba( 0, 0, 0, .15 ); position: relative; }
+.gsa-swatch i { position: absolute; right: 4px; bottom: 4px; width: 10px; height: 10px; border-radius: 50%; }
+.gsa-preview { background: repeating-conic-gradient( #f6f7f7 0% 25%, #fff 0% 50% ) 50% / 20px 20px; border-radius: 6px; padding: 16px; }
+.gsa-frame-wrap { margin: 0 auto; }
+.gsa-frame-wrap iframe { display: block; width: 100%; border: 0; }
+#gsa-code { width: 100%; font-family: Consolas, Monaco, monospace; font-size: 13px; }
+.gsa-ok { color: #00a32a; font-weight: 600; margin-left: 6px; }
+.gsa-settings { max-width: 860px; }

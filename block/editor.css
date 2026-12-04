@@ -1,0 +1,15 @@
+/* Gün Sayaç bloğu: düzenleyici görünümü */
+.gsb-wrap { position: relative; }
+.gsb-wrap iframe { display: block; width: 100%; border: 0; }
+/* Önizleme tıklamayı yakalamasın; blok seçilebilsin */
+.gsb-overlay { position: absolute; inset: 0; cursor: pointer; }
+.gsb-empty { padding: 16px; border: 1px dashed #c3c4c7; border-radius: 8px; color: #50575e; font-size: 13px; }
+.gsb-presets { display: grid; grid-template-columns: repeat( 4, 1fr ); gap: 8px; margin-bottom: 16px; }
+.gsb-preset { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 2px; border: 1px solid #dcdcde; border-radius: 6px; background: #fff; cursor: pointer; font-size: 11px; line-height: 1.2; }
+.gsb-preset:hover { border-color: #3858e9; }
+.gsb-preset.is-active { border-color: #3858e9; box-shadow: 0 0 0 1px #3858e9; }
+.gsb-swatch { width: 34px; height: 22px; border-radius: 5px; border: 1px solid rgba( 0, 0, 0, .15 ); position: relative; overflow: hidden; }
+.gsb-swatch i { position: absolute; right: 4px; bottom: 4px; width: 10px; height: 10px; border-radius: 50%; }
+.gsb-color-label { display: block; margin: 8px 0 6px; font-size: 11px; font-weight: 500; text-transform: uppercase; }
+.gsb-help { color: #757575; font-size: 12px; margin: -4px 0 12px; }
+.gsb-cats .components-checkbox-control { margin-bottom: 6px; }
